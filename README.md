@@ -84,6 +84,10 @@ Some of the skills listed here are tools I've used or learned in the past.</h4>
   <img width="1" />
   <a href="https://www.notion.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=notion" height="40" alt="notion logo" /></a>
   <img width="1" />
+  <a href="https://miro.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/miro.png" height="40" alt="notion logo" /></a>
+  <img width="1" />
+  <a href="http://figma.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=figma" height="40" alt="notion logo" /></a>
+  <img width="1" />
 </div>
 
 ### Socials
