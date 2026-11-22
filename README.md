@@ -49,11 +49,13 @@ Some of the skills listed here are tools I've used or learned in the past.</h4>
 
 ### Databases
 <div align="left">
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo" /></a>
-  <img width="1" />
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo" /></a>
   <img width="1" />
   <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=sqlite" height="40" alt="sqlite logo" /></a>
+  <img width="1" />
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=postgresql" height="40" alt="posgresql logo" /></a>
+  <img width="1" />
+  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo" /></a>
   <img width="1" />
   <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=firebase" height="40" alt="firebase logo" /></a>
   <img width="1" />
