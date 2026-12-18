@@ -21,9 +21,11 @@ Some of the skills listed here are tools I've used or learned in the past.</h4>
   <img width="1" />
   <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=r" height="40" alt="R logo" /></a>
   <img width="1" />
+  <a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=dart" height="40" alt="dart logo" /></a>
+  <img width="1" />
 </div>
 
-### Web Development
+### Web & App Development
 <div align="left">
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=html" height="40" alt="html logo" /></a>
   <img width="1" />
@@ -33,9 +35,9 @@ Some of the skills listed here are tools I've used or learned in the past.</h4>
   <img width="1" />
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo" /></a>
   <img width="1" />
-  <br>
   <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo" /></a>
   <img width="1" />
+  <br>
   <a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=vite" height="40" alt="vite logo" /></a>
   <img width="1" />
   <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="nextjs logo" /></a>
@@ -43,6 +45,8 @@ Some of the skills listed here are tools I've used or learned in the past.</h4>
   <a href="https://nodejs.org/en" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo" /></a>
   <img width="1" />
   <a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=express" height="40" alt="express logo" /></a>
+  <img width="1" />
+  <a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=flutter" height="40" alt="flutter logo" /></a>
   <img width="1" />
 </div>
 
@@ -75,9 +79,9 @@ Some of the skills listed here are tools I've used or learned in the past.</h4>
   <img width="1" />
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo" /></a>
   <img width="1" />
-  <br>
   <a href="https://www.postman.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=postman" height="40" alt="postman logo" /></a>
   <img width="1" />
+  <br>
   <a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=blender" height="40" alt="blender logo" /></a>
   <img width="1" />
   <a href="https://www.sketchup.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=sketchup" height="40" alt="sketchup logo" /></a>
